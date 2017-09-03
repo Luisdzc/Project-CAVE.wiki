@@ -1,4 +1,4 @@
-# Welcome to the Project-CAVE wiki!
+# Bitacora de seguimiento del proyecto Cave
 
 ## Primera semana
 * Se define un enfoque inicial para la elaboración del componente de visualización.
